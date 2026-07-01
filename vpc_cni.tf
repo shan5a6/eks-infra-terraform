@@ -10,7 +10,7 @@ resource "aws_eks_addon" "vpc_cni" {
       ENABLE_PREFIX_DELEGATION = "true"
       WARM_IP_TARGET           = "2"
       MINIMUM_IP_TARGET        = "1"
-      AWS_VPC_K8S_CNI_EXTERNALSNAT = "true"
+      AWS_VPC_K8S_CNI_EXTERNALSNAT = "false"
     }
   })
 
